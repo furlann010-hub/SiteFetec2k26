@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FETEC 2026 — Sustainability Nexus. Tecnologia e sustentabilidade em uma experiência interativa.">
+  <title>FETEC 2026 — Sustainability Nexus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Sustainability Nexus">
+      <span class="brand-mark">✦</span>
+      <span>FETEC<span class="brand-dot">.</span>26</span>
+    </a>
+    <nav>
+      <a href="#impacto">Impacto</a>
+      <a href="#pilares">Pilares</a>
+      <a href="#laboratorio">Laboratório</a>
+      <a href="#jogos">Experiências</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Alternar tema">☼</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-orb orb-a"></div>
+      <div class="hero-orb orb-b"></div>
+      <div class="grid-bg"></div>
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span></span> FETEC 2026 · SUSTENTABILIDADE + TECNOLOGIA</div>
+        <h1>O futuro não<br><em>espera.</em> <span>Ele começa agora.</span></h1>
+        <p>Uma experiência interativa que conecta inteligência artificial, inovação e consciência ambiental para imaginar um planeta mais inteligente.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary magnetic" href="#laboratorio">Explorar o futuro <span>↗</span></a>
+          <button class="btn btn-ghost" id="missionBtn">Iniciar missão <span>→</span></button>
+        </div>
+        <div class="hero-stats">
+          <div><strong data-count="17">0</strong><span>ODS conectados</span></div>
+          <div><strong data-count="6">0</strong><span>frentes de inovação</span></div>
+          <div><strong data-count="100">0</strong><span>% experiência digital</span></div>
+        </div>
+      </div>
+      <div class="planet-wrap reveal">
+        <div class="planet-ring ring-1"></div>
+        <div class="planet-ring ring-2"></div>
+        <div class="planet">
+          <div class="continent c1"></div><div class="continent c2"></div><div class="continent c3"></div>
+          <div class="planet-shine"></div>
+        </div>
+        <div class="orbit-dot dot-1"></div><div class="orbit-dot dot-2"></div>
+      </div>
+      <div class="scroll-cue"><span></span> role para explorar</div>
+    </section>
+
+    <section class="intro section" id="impacto">
+      <div class="section-kicker">01 / VISÃO</div>
+      <div class="split-heading">
+        <h2>Quando a tecnologia<br>encontra <span>propósito.</span></h2>
+        <p>Não se trata apenas de falar sobre sustentabilidade. Trata-se de transformar problemas reais em experiências, dados e soluções que qualquer pessoa consegue entender.</p>
+      </div>
+      <div class="impact-grid">
+        <article class="impact-card big tilt"><span class="card-index">01</span><div class="icon">◉</div><h3>Dados que<br>geram impacto</h3><p>Visualize indicadores ambientais e descubra como pequenas decisões alteram grandes resultados.</p><div class="line"></div></article>
+        <article class="impact-card tilt"><span class="card-index">02</span><div class="icon">⌁</div><h3>Experiência<br>que ensina</h3><p>Quiz, desafios e jogos transformam informação em participação.</p><div class="line"></div></article>
+        <article class="impact-card tilt"><span class="card-index">03</span><div class="icon">✦</div><h3>IA a favor<br>do planeta</h3><p>Imagine sensores, algoritmos e automação trabalhando para reduzir desperdícios.</p><div class="line"></div></article>
+      </div>
+    </section>
+
+    <section class="pillars section" id="pilares">
+      <div class="section-kicker">02 / SEIS FRENTES</div>
+      <div class="section-head"><h2>Um ecossistema<br><span>inteiro.</span></h2><p>Explore as ideias que conectam tecnologia e sustentabilidade.</p></div>
+      <div class="pillar-grid">
+        <article class="pillar-card featured tilt" data-theme="recycle"><div class="pillar-num">01</div><div class="pillar-symbol">↻</div><h3>Reciclagem<br>Inteligente</h3><p>Separação, rastreabilidade e logística reversa com tecnologia.</p><button class="learn-btn">Explorar →</button></article>
+        <article class="pillar-card tilt" data-theme="water"><div class="pillar-num">02</div><div class="pillar-symbol">≈</div><h3>Água &<br>Oceanos</h3><p>Monitoramento e preservação dos ecossistemas aquáticos.</p><button class="learn-btn">Explorar →</button></article>
+        <article class="pillar-card tilt" data-theme="city"><div class="pillar-num">03</div><div class="pillar-symbol">⌂</div><h3>Cidades<br>Inteligentes</h3><p>Mobilidade, energia e urbanismo pensando no amanhã.</p><button class="learn-btn">Explorar →</button></article>
+        <article class="pillar-card tilt" data-theme="ai"><div class="pillar-num">04</div><div class="pillar-symbol">◈</div><h3>IA &<br>Inovação</h3><p>Algoritmos e automação aplicados a desafios ambientais.</p><button class="learn-btn">Explorar →</button></article>
+        <article class="pillar-card tilt" data-theme="agro"><div class="pillar-num">05</div><div class="pillar-symbol">⌁</div><h3>Agro<br>Tech</h3><p>Solo, irrigação e produção mais eficiente e consciente.</p><button class="learn-btn">Explorar →</button></article>
+        <article class="pillar-card tilt" data-theme="energy"><div class="pillar-num">06</div><div class="pillar-symbol">⚡</div><h3>Energia<br>Limpa</h3><p>Fontes renováveis e eficiência para uma nova matriz.</p><button class="learn-btn">Explorar →</button></article>
+      </div>
+    </section>
+
+    <section class="lab section" id="laboratorio">
+      <div class="section-kicker">03 / NEXUS LAB</div>
+      <div class="lab-layout">
+        <div class="lab-copy">
+          <div class="status"><i></i> SISTEMA ONLINE</div>
+          <h2>Veja o planeta<br><span>como um sistema.</span></h2>
+          <p>Um painel conceitual em tempo real mostra como diferentes decisões ambientais podem mudar indicadores de uma cidade.</p>
+          <button class="btn btn-primary" id="simulateBtn">Rodar simulação <span>↗</span></button>
+        </div>
+        <div class="dashboard">
+          <div class="dash-top"><span>GLOBAL / SIMULAÇÃO 01</span><b id="dashStatus">STABLE</b></div>
+          <div class="dash-main"><div class="score-ring"><strong id="ecoScore">78</strong><span>eco score</span></div><div class="mini-bars"><div><span>Água</span><b><i style="width:82%"></i></b><em>82</em></div><div><span>Energia</span><b><i style="width:68%"></i></b><em>68</em></div><div><span>Reciclagem</span><b><i style="width:91%"></i></b><em>91</em></div><div><span>Mobilidade</span><b><i style="width:74%"></i></b><em>74</em></div></div></div>
+          <div class="chart"><svg viewBox="0 0 600 150" preserveAspectRatio="none"><polyline points="0,125 55,112 100,118 150,80 205,96 260,50 315,64 365,35 420,52 470,18 520,38 600,8"/></svg><div class="chart-labels"><span>JAN</span><span>MAR</span><span>JUN</span><span>SET</span><span>DEZ</span></div></div>
+          <div class="dash-footer"><span>CO₂ evitado</span><strong id="co2">2.480 kg</strong><span>↑ 18.4%</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-section section">
+      <div class="ai-card">
+        <div class="ai-grid"></div>
+        <div class="ai-copy"><div class="section-kicker">04 / ECO AI</div><h2>Pergunte.<br><span>A IA responde.</span></h2><p>Experimente uma simulação de assistente ambiental e descubra ideias práticas para o seu dia.</p></div>
+        <div class="chat">
+          <div class="chat-head"><span class="ai-avatar">✦</span><div><b>NEXUS AI</b><small>assistente ambiental</small></div><i></i></div>
+          <div class="chat-messages" id="chatMessages"><div class="bot">Olá! Sou o Nexus. Pergunte algo como <b>“como economizar água?”</b></div></div>
+          <div class="quick"><button data-q="Como economizar água?">Água</button><button data-q="Como reciclar eletrônicos?">Eletrônicos</button><button data-q="O que é cidade inteligente?">Cidades</button></div>
+          <form id="chatForm"><input id="chatInput" autocomplete="off" placeholder="Digite sua pergunta..."><button>↑</button></form>
+        </div>
+      </div>
+    </section>
+
+    <section class="game section" id="jogos">
+      <div class="section-kicker">05 / ECO CHALLENGE</div>
+      <div class="game-head"><h2>Você consegue<br><span>salvar a cidade?</span></h2><p>Escolha as melhores decisões. Cada escolha muda o equilíbrio do ecossistema.</p></div>
+      <div class="game-shell">
+        <div class="game-world">
+          <div class="sun"></div><div class="cloud cloud-1"></div><div class="cloud cloud-2"></div>
+          <div class="city-buildings"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="tree t1">♣</div><div class="tree t2">♣</div><div class="tree t3">♣</div>
+          <div class="road"></div>
+          <div class="city-label">ECO CITY / 2040</div>
+        </div>
+        <div class="game-panel">
+          <div class="game-progress"><span id="roundText">DECISÃO 1 / 3</span><b><i id="gameProgress"></i></b></div>
+          <h3 id="scenarioTitle">Como sua cidade vai gerar energia?</h3>
+          <p id="scenarioText">A demanda energética cresceu. Escolha uma solução de longo prazo.</p>
+          <div class="choices" id="choices"></div>
+          <div class="game-result" id="gameResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz section">
+      <div class="quiz-card">
+        <div class="quiz-left"><div class="section-kicker">06 / QUIZ</div><h2>Quanto você<br><span>sabe sobre o futuro?</span></h2><p>Teste seus conhecimentos em 5 perguntas rápidas.</p></div>
+        <div class="quiz-right" id="quizBox">
+          <div class="quiz-meta"><span id="quizCount">01 / 05</span><span id="quizScore">0 pts</span></div>
+          <div class="quiz-progress"><i id="quizProgress"></i></div>
+          <h3 id="quizQuestion"></h3>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback" id="quizFeedback"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final section">
+      <div class="final-orb"></div>
+      <div class="final-content"><div class="eyebrow"><span></span> O FUTURO É UMA ESCOLHA</div><h2>Não espere o futuro.<br><em>Construa.</em></h2><p>Conhecimento vira ação quando tecnologia encontra propósito.</p><a href="#top" class="btn btn-primary magnetic">Voltar ao início ↑</a></div>
+    </section>
+  </main>
+
+  <footer><span>FETEC 2026</span><span>SUSTAINABILITY NEXUS</span><span>TECNOLOGIA + PROPÓSITO</span></footer>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
